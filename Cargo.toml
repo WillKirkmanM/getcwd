@@ -1,0 +1,8 @@
+[package]
+name = "getcwd"
+version = "0.1.0"
+edition = "2024"
+description = "The getcwd Command Resolves the Physical Linux Working Directory and Compares It with PWD to Expose Symbolic Link Paths and Stale Shell State"
+
+[dependencies]
+clap = { version = "=4.6.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context", "suggestions"] }
